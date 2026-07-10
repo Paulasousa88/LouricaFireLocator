@@ -1,0 +1,150 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#painel {
+    background: #2c3e50;
+    color: white;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#painel h2 {
+    margin: 0 20px 0 0;
+    font-size: 20px;
+}
+
+#painel input {
+    width: 80px;
+    padding: 5px;
+    font-size: 16px;
+}
+
+#painel button {
+    padding: 6px 12px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#resultado {
+    background: #ecf0f1;
+    padding: 8px 12px;
+    font-size: 15px;
+    border-bottom: 1px solid #ccc;
+    min-height: 22px;
+}
+
+#map {
+    flex: 1;
+    width: 100%;
+}
+
+.leaflet-popup-content {
+    font-size: 14px;
+}
+#listaFreguesias {
+
+    padding: 10px;
+
+    background: white;
+
+    border-top: 1px solid #ccc;
+
+    max-height: 180px;
+
+    overflow-y: auto;
+
+    font-size: 14px;
+
+}
+
+#listaFreguesias h3{
+
+    margin-top:0;
+
+}
+#resultadoPrincipal{
+
+    background:#fff8dc;
+
+    border:2px solid #cc0000;
+
+    border-radius:8px;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    margin-bottom:10px;
+
+}
+/*
+#resultadoPrincipal{
+
+    background:#fff8dc;
+
+    border:2px solid #cc0000;
+
+    border-radius:8px;
+
+    padding:12px;
+
+    margin-top:10px;
+
+    margin-bottom:10px;
+
+}
+
+#resultadoPrincipal h2{
+
+    margin:0;
+
+    color:#cc0000;
+
+}
+*/
+
+#resultadoPrincipal h2{
+
+    margin:0;
+
+    color:#cc0000;
+
+}
+
+#freguesiaPrincipal{
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    margin-top:10px;
+
+}
+
+#distanciaPrincipal{
+
+    font-size:18px;
+
+    margin-top:5px;
+
+    color:#444;
+
+}
